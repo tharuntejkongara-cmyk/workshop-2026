@@ -1,7 +1,7 @@
 #include<iostream>
 using namespace std;
 int main(){
-    int a = 30;
-    cout<<"The vakue of a is "<<a<<endl;
-    return 0
+    int num = 50;
+    cout<<"The value of num is "<<num<<endl;
+    return 0;
 }
